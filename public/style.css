@@ -1,0 +1,33 @@
+:root{color:#20241c;background:#f6f5ee;font:16px/1.5 system-ui,sans-serif;--line:#d6d7cd;--accent:#253a29}
+*{box-sizing:border-box}
+body{margin:0}
+.wrap{width:min(1120px,calc(100% - 3rem));margin-inline:auto}
+a{color:inherit;text-underline-offset:.25em}
+.top{display:flex;justify-content:space-between;align-items:center;padding:1.15rem 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;text-decoration:none}
+#count{background:#e2e8da;padding:.15rem .5rem;border-radius:20px;margin-left:.25rem}
+.intro{margin:1rem 0 2.5rem;padding:clamp(1.5rem,6vw,4.5rem);border-radius:1.2rem;background:#dce7d6}
+.intro h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(4rem,10vw,8rem);line-height:.84;letter-spacing:-.08em;margin:.35em 0}
+.intro p,.intro a{font-weight:650}
+.layout{display:grid;grid-template-columns: minmax(0,1fr) minmax(16rem,20rem);align-items:start;gap:2rem}
+h2{font-size:1.6rem;letter-spacing:-.04em}
+.filters{display:grid;grid-template-columns:2fr 1fr;gap:1rem}
+label{display:grid;gap:.3rem;font-size:.92rem;font-weight:650}
+input,select,button{font:inherit;border:1px solid var(--line);border-radius:.5rem;padding:.6rem .75rem;min-width:0;background:#fff;color:inherit}
+button{color:white;background:var(--accent);border-color:var(--accent);cursor:pointer}
+button:disabled{opacity:.55;cursor:default}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:1rem}
+.product{display:grid;gap:.45rem;background:#fff;padding:.75rem;border-radius:.9rem;border:1px solid var(--line)}
+.product h3,.product p{margin:0}
+.product p{font-size:.92rem;color:#484c44}
+.art{display:grid;place-items:center;min-height:8rem;border-radius:.5rem;font:3rem Georgia,serif}
+.sage{background:#dce7d6}.sand{background:#f1dfba}.rose{background:#efdcd4}.blue{background:#d8e6e9}
+aside{background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1rem}
+aside h2{margin-top:0}
+#items{list-style:none;padding:0}
+#items li{display:flex;justify-content:space-between;align-items:center;gap:.4rem;border-bottom:1px solid var(--line);padding:.5rem 0}
+.quantity{display:flex;gap:.5rem;align-items:center}
+.quantity button{padding:.15rem .5rem}
+#order:not([hidden]){display:grid;gap:.75rem}
+footer{margin-top:3rem;padding:1.2rem 0;border-top:1px solid var(--line)}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.wrap{width:calc(100% - 2rem)}}

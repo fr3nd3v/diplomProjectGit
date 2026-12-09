@@ -1,22 +1,13 @@
-# Online store with its own custom CRM
-Yeah.. I know the code here is a mess but this is my first big project and it is dear to me. ***Previews can be viewed in the folder*** **previewOnlineShop**
+# Бюро вещей
 
-## is implemented here:
+Небольшой учебный интернет-магазин на HTML, CSS, ванильном JavaScript и PHP. В каталоге есть поиск и категории, корзина хранится в браузере, а заказы сохраняются в SQLite. Оплата и доставка в этой версии не подключены.
 
-• **Authorization and registration system**
+## Запуск
 
-• **Form validation**
+Нужны PHP 8.2+ и расширение PDO SQLite. Из корня репозитория:
 
-• **Templates for input**
+```sh
+php -S 127.0.0.1:8000 -t public
+```
 
-• **Adding/removing items to cart, calculating the sum of the total**
-
-• **Search for items by price and attribute**
-
-• **User profile with order history**
-
-• **Admin panel with the ability to add / delete / edit items, also implemented the ability to change the status of the goods - sent, in processing, delivered, canceled, etc.**
-
-• **Storage of all data in the database**
-
-• **Goods rendering using JSON**
+Откройте http://127.0.0.1:8000. При первом заказе появится `var/shop.sqlite`. Для размещения укажите `public` как document root и дайте процессу PHP права записи в `var`. Каталог можно менять в `public/api.php`. Прежняя схема MySQL этой версии не требуется.
